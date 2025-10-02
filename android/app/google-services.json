@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30103005199",
+    "project_id": "rick-and-morty-551cd",
+    "storage_bucket": "rick-and-morty-551cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30103005199:android:fd6c0ab63a9dde67711b7a",
+        "android_client_info": {
+          "package_name": "com.example.zadanie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaztR5oM5ScY9MVxC6XYxB0N1Zfbwicuk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
